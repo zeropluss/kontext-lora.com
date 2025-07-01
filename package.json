@@ -1,0 +1,50 @@
+{
+  "name": "kontext-lora-website",
+  "version": "1.0.0",
+  "description": "Flux Kontext Lora - Advanced AI Image Generation Tool Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve . -p 3000",
+    "dev": "npx serve . -p 3000 --live",
+    "build": "echo 'Static site - no build required'",
+    "test": "echo 'Tests not implemented yet'",
+    "serve": "npx serve . -p 3000",
+    "deploy": "echo 'Ready for deployment'"
+  },
+  "keywords": [
+    "flux",
+    "kontext",
+    "lora",
+    "ai",
+    "image-generation",
+    "machine-learning",
+    "artificial-intelligence",
+    "flux-contrasting",
+    "flux-kotlin",
+    "flux-contextwrite",
+    "fluxion-lark",
+    "flux-analyzer"
+  ],
+  "author": "Kontext Lora Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kontext-lora/kontext-lora.com.git"
+  },
+  "homepage": "https://kontext-lora.com",
+  "bugs": {
+    "url": "https://github.com/kontext-lora/kontext-lora.com/issues"
+  },
+  "devDependencies": {
+    "serve": "^14.2.1"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+} 
