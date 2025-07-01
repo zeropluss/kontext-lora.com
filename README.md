@@ -96,6 +96,12 @@ npx serve . -p 3000
 
 ## 更新日志
 
+### v1.2.0 (2024-12-19)
+- ✅ 增加iframe尺寸：宽度x2 (1700px)，高度x2.8 (1260px)
+- ✅ 优化AI工具内容显示完整性
+- ✅ 修复HTML格式问题
+- ✅ 推送代码到GitHub仓库
+
 ### v1.1.0 (2024-12-19)
 - ✅ 添加Google Analytics追踪 (G-DLR0SFXG99)
 - ✅ 添加Pageview Analytics追踪
