@@ -196,15 +196,15 @@ function adjustIframeSize() {
         if (window.innerWidth <= 768) {
             // 移动端适配
             iframe.style.width = '100%';
-            iframe.style.height = '300px';
+            iframe.style.height = '840px'; // 300px * 2.8 = 840px
         } else if (window.innerWidth <= 1024) {
             // 平板端适配
-            iframe.style.width = Math.min(containerWidth, 700) + 'px';
-            iframe.style.height = '400px';
+            iframe.style.width = Math.min(containerWidth, 1400) + 'px'; // 700px * 2 = 1400px
+            iframe.style.height = '1120px'; // 400px * 2.8 = 1120px
         } else {
             // 桌面端
-            iframe.style.width = '850px';
-            iframe.style.height = '450px';
+            iframe.style.width = '1700px'; // 850px * 2 = 1700px
+            iframe.style.height = '1260px'; // 450px * 2.8 = 1260px
         }
     }
 }
